@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 54" width="100%" height="54" role="img" aria-label="Twinkling festive fairy lights divider">
+  <defs>
+    <filter id="bulb-glow" x="-120%" y="-120%" width="340%" height="340%">
+      <feGaussianBlur stdDeviation="2.5" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <style>
+      .wire { fill: none; stroke: #30363d; stroke-width: 2; stroke-linecap: round; }
+      .cap { fill: #6e7681; }
+      .t1 { animation: twA 2.2s ease-in-out infinite; }
+      .t2 { animation: twB 2.7s ease-in-out infinite; }
+      .t3 { animation: twA 2.0s ease-in-out infinite 0.6s; }
+      .t4 { animation: twB 2.5s ease-in-out infinite 1.0s; }
+      @keyframes twA { 0%,100% { opacity: 1; } 50% { opacity: 0.48; } }
+      @keyframes twB { 0%,100% { opacity: 0.52; } 50% { opacity: 1; } }
+    </style>
+  </defs>
+  <!-- Twinkling fairy lights divider -->
+  <path class="wire" d="M 8,10 Q 78,32 148,10 Q 218,32 288,10 Q 358,32 428,10 Q 498,32 568,10 Q 638,32 708,10 Q 770,32 832,10"/>
+  <g transform="translate(45.8,18.7) rotate(-8) scale(1.00)">
+    <rect class="cap" x="-2.6" y="-1.5" width="5.2" height="4.2" rx="1"/>
+    <path class="t1" d="M -2.5,2 C -4.6,5 -5.4,10.5 -3.6,14.5 C -2.0,17.8 2.0,17.8 3.6,14.5 C 5.4,10.5 4.6,5 2.5,2 Z" fill="#d60606" stroke="#ff6b6b" stroke-width="0.65" filter="url(#bulb-glow)"/>
+    <ellipse cx="-1.3" cy="8.2" rx="0.9" ry="2.6" fill="#ffd6d6" opacity="0.65"/>
+  </g>
+  <g transform="translate(110.2,18.7) rotate(5) scale(0.92)">
+    <rect class="cap" x="-2.6" y="-1.5" width="5.2" height="4.2" rx="1"/>
+    <path class="t2" d="M -2.5,2 C -4.6,5 -5.4,10.5 -3.6,14.5 C -2.0,17.8 2.0,17.8 3.6,14.5 C 5.4,10.5 4.6,5 2.5,2 Z" fill="#2ea043" stroke="#7ee787" stroke-width="0.65" filter="url(#bulb-glow)"/>
+    <ellipse cx="-1.3" cy="8.2" rx="0.9" ry="2.6" fill="#d2fedb" opacity="0.65"/>
+  </g>
+  <g transform="translate(185.8,18.7) rotate(-4) scale(1.06)">
+    <rect class="cap" x="-2.6" y="-1.5" width="5.2" height="4.2" rx="1"/>
+    <path class="t3" d="M -2.5,2 C -4.6,5 -5.4,10.5 -3.6,14.5 C -2.0,17.8 2.0,17.8 3.6,14.5 C 5.4,10.5 4.6,5 2.5,2 Z" fill="#e3b341" stroke="#ffe799" stroke-width="0.65" filter="url(#bulb-glow)"/>
+    <ellipse cx="-1.3" cy="8.2" rx="0.9" ry="2.6" fill="#fff8db" opacity="0.65"/>
+  </g>
+  <g transform="translate(250.2,18.7) rotate(9) scale(0.95)">
+    <rect class="cap" x="-2.6" y="-1.5" width="5.2" height="4.2" rx="1"/>
+    <path class="t4" d="M -2.5,2 C -4.6,5 -5.4,10.5 -3.6,14.5 C -2.0,17.8 2.0,17.8 3.6,14.5 C 5.4,10.5 4.6,5 2.5,2 Z" fill="#388bfd" stroke="#a5d6ff" stroke-width="0.65" filter="url(#bulb-glow)"/>
+    <ellipse cx="-1.3" cy="8.2" rx="0.9" ry="2.6" fill="#e6f3ff" opacity="0.65"/>
+  </g>
+  <g transform="translate(325.8,18.7) rotate(-6) scale(1.04)">
+    <rect class="cap" x="-2.6" y="-1.5" width="5.2" height="4.2" rx="1"/>
+    <path class="t2" d="M -2.5,2 C -4.6,5 -5.4,10.5 -3.6,14.5 C -2.0,17.8 2.0,17.8 3.6,14.5 C 5.4,10.5 4.6,5 2.5,2 Z" fill="#db61a2" stroke="#ffbedd" stroke-width="0.65" filter="url(#bulb-glow)"/>
+    <ellipse cx="-1.3" cy="8.2" rx="0.9" ry="2.6" fill="#ffeaf4" opacity="0.65"/>
+  </g>
+  <g transform="translate(390.2,18.7) rotate(4) scale(0.90)">
+    <rect class="cap" x="-2.6" y="-1.5" width="5.2" height="4.2" rx="1"/>
+    <path class="t1" d="M -2.5,2 C -4.6,5 -5.4,10.5 -3.6,14.5 C -2.0,17.8 2.0,17.8 3.6,14.5 C 5.4,10.5 4.6,5 2.5,2 Z" fill="#d60606" stroke="#ff6b6b" stroke-width="0.65" filter="url(#bulb-glow)"/>
+    <ellipse cx="-1.3" cy="8.2" rx="0.9" ry="2.6" fill="#ffd6d6" opacity="0.65"/>
+  </g>
+  <g transform="translate(465.8,18.7) rotate(-9) scale(1.05)">
+    <rect class="cap" x="-2.6" y="-1.5" width="5.2" height="4.2" rx="1"/>
+    <path class="t2" d="M -2.5,2 C -4.6,5 -5.4,10.5 -3.6,14.5 C -2.0,17.8 2.0,17.8 3.6,14.5 C 5.4,10.5 4.6,5 2.5,2 Z" fill="#2ea043" stroke="#7ee787" stroke-width="0.65" filter="url(#bulb-glow)"/>
+    <ellipse cx="-1.3" cy="8.2" rx="0.9" ry="2.6" fill="#d2fedb" opacity="0.65"/>
+  </g>
+  <g transform="translate(530.2,18.7) rotate(6) scale(0.93)">
+    <rect class="cap" x="-2.6" y="-1.5" width="5.2" height="4.2" rx="1"/>
+    <path class="t3" d="M -2.5,2 C -4.6,5 -5.4,10.5 -3.6,14.5 C -2.0,17.8 2.0,17.8 3.6,14.5 C 5.4,10.5 4.6,5 2.5,2 Z" fill="#e3b341" stroke="#ffe799" stroke-width="0.65" filter="url(#bulb-glow)"/>
+    <ellipse cx="-1.3" cy="8.2" rx="0.9" ry="2.6" fill="#fff8db" opacity="0.65"/>
+  </g>
+  <g transform="translate(605.8,18.7) rotate(-3) scale(1.02)">
+    <rect class="cap" x="-2.6" y="-1.5" width="5.2" height="4.2" rx="1"/>
+    <path class="t4" d="M -2.5,2 C -4.6,5 -5.4,10.5 -3.6,14.5 C -2.0,17.8 2.0,17.8 3.6,14.5 C 5.4,10.5 4.6,5 2.5,2 Z" fill="#388bfd" stroke="#a5d6ff" stroke-width="0.65" filter="url(#bulb-glow)"/>
+    <ellipse cx="-1.3" cy="8.2" rx="0.9" ry="2.6" fill="#e6f3ff" opacity="0.65"/>
+  </g>
+  <g transform="translate(670.2,18.7) rotate(8) scale(0.96)">
+    <rect class="cap" x="-2.6" y="-1.5" width="5.2" height="4.2" rx="1"/>
+    <path class="t2" d="M -2.5,2 C -4.6,5 -5.4,10.5 -3.6,14.5 C -2.0,17.8 2.0,17.8 3.6,14.5 C 5.4,10.5 4.6,5 2.5,2 Z" fill="#db61a2" stroke="#ffbedd" stroke-width="0.65" filter="url(#bulb-glow)"/>
+    <ellipse cx="-1.3" cy="8.2" rx="0.9" ry="2.6" fill="#ffeaf4" opacity="0.65"/>
+  </g>
+  <g transform="translate(741.5,18.7) rotate(-7) scale(1.04)">
+    <rect class="cap" x="-2.6" y="-1.5" width="5.2" height="4.2" rx="1"/>
+    <path class="t1" d="M -2.5,2 C -4.6,5 -5.4,10.5 -3.6,14.5 C -2.0,17.8 2.0,17.8 3.6,14.5 C 5.4,10.5 4.6,5 2.5,2 Z" fill="#d60606" stroke="#ff6b6b" stroke-width="0.65" filter="url(#bulb-glow)"/>
+    <ellipse cx="-1.3" cy="8.2" rx="0.9" ry="2.6" fill="#ffd6d6" opacity="0.65"/>
+  </g>
+  <g transform="translate(798.5,18.7) rotate(5) scale(0.92)">
+    <rect class="cap" x="-2.6" y="-1.5" width="5.2" height="4.2" rx="1"/>
+    <path class="t2" d="M -2.5,2 C -4.6,5 -5.4,10.5 -3.6,14.5 C -2.0,17.8 2.0,17.8 3.6,14.5 C 5.4,10.5 4.6,5 2.5,2 Z" fill="#2ea043" stroke="#7ee787" stroke-width="0.65" filter="url(#bulb-glow)"/>
+    <ellipse cx="-1.3" cy="8.2" rx="0.9" ry="2.6" fill="#d2fedb" opacity="0.65"/>
+  </g>
+</svg>

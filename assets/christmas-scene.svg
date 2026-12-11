@@ -1,0 +1,312 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1160 448" width="100%" height="448" role="img" aria-label="Subtle non-symmetrical winter Christmas village ASCII panorama">
+  <defs>
+    <linearGradient id="grad-merry" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#ff3b47"><animate attributeName="stop-color" values="#ff3b47;#ff7070;#ffd166;#ff3b47" dur="5.5s" repeatCount="indefinite"/></stop>
+      <stop offset="50%" stop-color="#ff6b8b"><animate attributeName="stop-color" values="#ff6b8b;#ffd166;#ff4757;#ff6b8b" dur="5.5s" repeatCount="indefinite"/></stop>
+      <stop offset="100%" stop-color="#ffd166"><animate attributeName="stop-color" values="#ffd166;#ff4757;#ff7096;#ffd166" dur="5.5s" repeatCount="indefinite"/></stop>
+    </linearGradient>
+    <linearGradient id="grad-xmas" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#ffffff"><animate attributeName="stop-color" values="#ffffff;#bfe6ff;#ffe8f2;#ffffff" dur="6s" repeatCount="indefinite"/></stop>
+      <stop offset="100%" stop-color="#9be0ff"><animate attributeName="stop-color" values="#9be0ff;#ffffff;#ffd166;#9be0ff" dur="6s" repeatCount="indefinite"/></stop>
+    </linearGradient>
+    <pattern id="shade-merry" width="3" height="3" patternUnits="userSpaceOnUse">
+      <rect width="1.7" height="1.7" fill="#9c2130" opacity="0.88"/>
+      <rect x="1.5" y="1.5" width="1.5" height="1.5" fill="#6b1520" opacity="0.72"/>
+    </pattern>
+    <pattern id="shade-xmas" width="3" height="3" patternUnits="userSpaceOnUse">
+      <rect width="1.7" height="1.7" fill="#4f6d8f" opacity="0.88"/>
+      <rect x="1.5" y="1.5" width="1.5" height="1.5" fill="#324861" opacity="0.72"/>
+    </pattern>
+
+    <linearGradient id="c-merry" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#ff4757"/><stop offset="100%" stop-color="#ff7b93"/>
+    </linearGradient>
+    <linearGradient id="c-xmas" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#f0f6fc"/><stop offset="100%" stop-color="#bfe2ff"/>
+    </linearGradient>
+    <linearGradient id="c-star" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#fff4ad"/><stop offset="100%" stop-color="#ffb703"/>
+    </linearGradient>
+    <linearGradient id="c-tree" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#56d364"/><stop offset="55%" stop-color="#2ea043"/><stop offset="100%" stop-color="#238636"/>
+    </linearGradient>
+    <linearGradient id="c-orn" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ff4d4d"><animate attributeName="stop-color" values="#ff4d4d;#ffe066;#79c0ff;#ff7eb6;#ff4d4d" dur="4s" repeatCount="indefinite"/></stop>
+      <stop offset="100%" stop-color="#ffe066"><animate attributeName="stop-color" values="#ffe066;#79c0ff;#ff7eb6;#ff4d4d;#ffe066" dur="4s" repeatCount="indefinite"/></stop>
+    </linearGradient>
+    <linearGradient id="c-gift" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#79c0ff"/><stop offset="50%" stop-color="#a371f7"/><stop offset="100%" stop-color="#ff7eb6"/>
+    </linearGradient>
+    <linearGradient id="c-fire" x1="0%" y1="100%" x2="0%" y2="0%">
+      <stop offset="0%" stop-color="#ff3b3b"/>
+      <stop offset="55%" stop-color="#ff9f43"><animate attributeName="stop-color" values="#ff9f43;#ffe066;#ff6b6b;#ff9f43" dur="2.1s" repeatCount="indefinite"/></stop>
+      <stop offset="100%" stop-color="#ffe066"/>
+    </linearGradient>
+    <linearGradient id="c-hearth" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#e29578"/><stop offset="100%" stop-color="#9e5438"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1160" height="448" rx="10" fill="#0d1117"/>
+
+  <!-- Upper snow watermark -->
+  <g fill="#e6edf3" opacity="0.10" font-family="JetBrains Mono, Consolas, monospace" font-weight="600">
+    <text x="48" y="20" font-size="15" xml:space="preserve"><tspan x="48" dy="0">  |  </tspan><tspan x="48" dy="14.5">--*--</tspan><tspan x="48" dy="14.5"> _|_ </tspan></text>
+    <text x="293" y="20" font-size="15" xml:space="preserve"><tspan x="293" dy="0"> \|/ </tspan><tspan x="293" dy="14.5">--o--</tspan><tspan x="293" dy="14.5"> /|\ </tspan></text>
+    <text x="538" y="20" font-size="15" xml:space="preserve"><tspan x="538" dy="0">  |  </tspan><tspan x="538" dy="14.5">--*--</tspan><tspan x="538" dy="14.5"> _|_ </tspan></text>
+    <text x="783" y="20" font-size="15" xml:space="preserve"><tspan x="783" dy="0"> \|/ </tspan><tspan x="783" dy="14.5">--o--</tspan><tspan x="783" dy="14.5"> /|\ </tspan></text>
+    <text x="1028" y="20" font-size="15" xml:space="preserve"><tspan x="1028" dy="0">  |  </tspan><tspan x="1028" dy="14.5">--*--</tspan><tspan x="1028" dy="14.5"> _|_ </tspan></text>
+    <text x="155" y="74" font-size="15" xml:space="preserve"><tspan x="155" dy="0"> \|/ </tspan><tspan x="155" dy="14.5">--o--</tspan><tspan x="155" dy="14.5"> /|\ </tspan></text>
+    <text x="400" y="74" font-size="15" xml:space="preserve"><tspan x="400" dy="0">  |  </tspan><tspan x="400" dy="14.5">--*--</tspan><tspan x="400" dy="14.5"> _|_ </tspan></text>
+    <text x="645" y="74" font-size="15" xml:space="preserve"><tspan x="645" dy="0"> \|/ </tspan><tspan x="645" dy="14.5">--o--</tspan><tspan x="645" dy="14.5"> /|\ </tspan></text>
+    <text x="890" y="74" font-size="15" xml:space="preserve"><tspan x="890" dy="0">  |  </tspan><tspan x="890" dy="14.5">--*--</tspan><tspan x="890" dy="14.5"> _|_ </tspan></text>
+  </g>
+
+  <!-- Block-shadow Merry Christmas header -->
+  <g aria-label="Merry Christmas block banner">
+    <rect x="248.45" y="8.00" width="26.98" height="7.38" fill="url(#grad-merry)"/>
+    <rect x="288.50" y="8.00" width="26.98" height="7.38" fill="url(#grad-merry)"/>
+    <rect x="519.90" y="8.00" width="40.33" height="7.38" fill="url(#grad-xmas)"/>
+    <rect x="568.85" y="8.00" width="22.53" height="7.38" fill="url(#grad-xmas)"/>
+    <rect x="666.75" y="8.00" width="13.63" height="7.38" fill="url(#grad-xmas)"/>
+    <rect x="729.05" y="8.00" width="22.53" height="7.38" fill="url(#grad-xmas)"/>
+    <rect x="244.00" y="15.10" width="9.18" height="7.38" fill="url(#shade-merry)"/>
+    <rect x="252.90" y="15.10" width="26.98" height="7.38" fill="url(#grad-merry)"/>
+    <rect x="284.05" y="15.10" width="26.98" height="7.38" fill="url(#grad-merry)"/>
+    <rect x="515.45" y="15.10" width="13.63" height="7.38" fill="url(#grad-xmas)"/>
+    <rect x="528.80" y="15.10" width="22.53" height="7.38" fill="url(#shade-xmas)"/>
+    <rect x="551.05" y="15.10" width="13.63" height="7.38" fill="url(#grad-xmas)"/>
+    <rect x="564.40" y="15.10" width="9.18" height="7.38" fill="url(#shade-xmas)"/>
+    <rect x="573.30" y="15.10" width="13.63" height="7.38" fill="url(#grad-xmas)"/>
+    <rect x="662.30" y="15.10" width="13.63" height="7.38" fill="url(#shade-xmas)"/>
+    <rect x="724.60" y="15.10" width="9.18" height="7.38" fill="url(#shade-xmas)"/>
+    <rect x="733.50" y="15.10" width="13.63" height="7.38" fill="url(#grad-xmas)"/>
+    <rect x="248.45" y="22.20" width="4.73" height="7.38" fill="url(#shade-merry)"/>
+    <rect x="252.90" y="22.20" width="13.63" height="7.38" fill="url(#grad-merry)"/>
+    <rect x="266.25" y="22.20" width="4.73" height="7.38" fill="url(#shade-merry)"/>
+    <rect x="270.70" y="22.20" width="22.53" height="7.38" fill="url(#grad-merry)"/>
+    <rect x="292.95" y="22.20" width="4.73" height="7.38" fill="url(#shade-merry)"/>
+    <rect x="297.40" y="22.20" width="13.63" height="7.38" fill="url(#grad-merry)"/>
+    <rect x="324.10" y="22.20" width="26.98" height="7.38" fill="url(#grad-merry)"/>
+    <rect x="359.70" y="22.20" width="35.88" height="7.38" fill="url(#grad-merry)"/>
+    <rect x="404.20" y="22.20" width="35.88" height="7.38" fill="url(#grad-merry)"/>
+    <rect x="448.70" y="22.20" width="22.53" height="7.38" fill="url(#grad-merry)"/>
+    <rect x="475.40" y="22.20" width="18.08" height="7.38" fill="url(#grad-merry)"/>
+    <rect x="511.00" y="22.20" width="13.63" height="7.38" fill="url(#grad-xmas)"/>
+    <rect x="546.60" y="22.20" width="13.63" height="7.38" fill="url(#shade-xmas)"/>
+    <rect x="568.85" y="22.20" width="4.73" height="7.38" fill="url(#shade-xmas)"/>
+    <rect x="573.30" y="22.20" width="31.43" height="7.38" fill="url(#grad-xmas)"/>
+    <rect x="617.80" y="22.20" width="35.88" height="7.38" fill="url(#grad-xmas)"/>
+    <rect x="662.30" y="22.20" width="18.08" height="7.38" fill="url(#grad-xmas)"/>
+    <rect x="693.45" y="22.20" width="22.53" height="7.38" fill="url(#grad-xmas)"/>
+    <rect x="724.60" y="22.20" width="31.43" height="7.38" fill="url(#grad-xmas)"/>
+    <rect x="769.10" y="22.20" width="58.13" height="7.38" fill="url(#grad-xmas)"/>
+    <rect x="844.75" y="22.20" width="26.98" height="7.38" fill="url(#grad-xmas)"/>
+    <rect x="889.25" y="22.20" width="22.53" height="7.38" fill="url(#grad-xmas)"/>
+    <rect x="248.45" y="29.30" width="4.73" height="7.38" fill="url(#shade-merry)"/>
+    <rect x="252.90" y="29.30" width="13.63" height="7.38" fill="url(#grad-merry)"/>
+    <rect x="266.25" y="29.30" width="9.18" height="7.38" fill="url(#shade-merry)"/>
+    <rect x="275.15" y="29.30" width="13.63" height="7.38" fill="url(#grad-merry)"/>
+    <rect x="292.95" y="29.30" width="4.73" height="7.38" fill="url(#shade-merry)"/>
+    <rect x="297.40" y="29.30" width="13.63" height="7.38" fill="url(#grad-merry)"/>
+    <rect x="319.65" y="29.30" width="13.63" height="7.38" fill="url(#grad-merry)"/>
+    <rect x="333.00" y="29.30" width="9.18" height="7.38" fill="url(#shade-merry)"/>
+    <rect x="341.90" y="29.30" width="13.63" height="7.38" fill="url(#grad-merry)"/>
+    <rect x="355.25" y="29.30" width="9.18" height="7.38" fill="url(#shade-merry)"/>
+    <rect x="364.15" y="29.30" width="13.63" height="7.38" fill="url(#grad-merry)"/>
+    <rect x="377.50" y="29.30" width="9.18" height="7.38" fill="url(#shade-merry)"/>
+    <rect x="386.40" y="29.30" width="13.63" height="7.38" fill="url(#grad-merry)"/>
+    <rect x="399.75" y="29.30" width="9.18" height="7.38" fill="url(#shade-merry)"/>
+    <rect x="408.65" y="29.30" width="13.63" height="7.38" fill="url(#grad-merry)"/>
+    <rect x="422.00" y="29.30" width="9.18" height="7.38" fill="url(#shade-merry)"/>
+    <rect x="430.90" y="29.30" width="13.63" height="7.38" fill="url(#grad-merry)"/>
+    <rect x="444.25" y="29.30" width="9.18" height="7.38" fill="url(#shade-merry)"/>
+    <rect x="453.15" y="29.30" width="13.63" height="7.38" fill="url(#grad-merry)"/>
+    <rect x="470.95" y="29.30" width="4.73" height="7.38" fill="url(#shade-merry)"/>
+    <rect x="475.40" y="29.30" width="13.63" height="7.38" fill="url(#grad-merry)"/>
+    <rect x="506.55" y="29.30" width="4.73" height="7.38" fill="url(#shade-xmas)"/>
+    <rect x="511.00" y="29.30" width="13.63" height="7.38" fill="url(#grad-xmas)"/>
+    <rect x="568.85" y="29.30" width="4.73" height="7.38" fill="url(#shade-xmas)"/>
+    <rect x="573.30" y="29.30" width="13.63" height="7.38" fill="url(#grad-xmas)"/>
+    <rect x="586.65" y="29.30" width="9.18" height="7.38" fill="url(#shade-xmas)"/>
+    <rect x="595.55" y="29.30" width="13.63" height="7.38" fill="url(#grad-xmas)"/>
+    <rect x="613.35" y="29.30" width="9.18" height="7.38" fill="url(#shade-xmas)"/>
+    <rect x="622.25" y="29.30" width="13.63" height="7.38" fill="url(#grad-xmas)"/>
+    <rect x="635.60" y="29.30" width="9.18" height="7.38" fill="url(#shade-xmas)"/>
+    <rect x="644.50" y="29.30" width="13.63" height="7.38" fill="url(#grad-xmas)"/>
+    <rect x="657.85" y="29.30" width="9.18" height="7.38" fill="url(#shade-xmas)"/>
+    <rect x="666.75" y="29.30" width="13.63" height="7.38" fill="url(#grad-xmas)"/>
+    <rect x="689.00" y="29.30" width="13.63" height="7.38" fill="url(#grad-xmas)"/>
+    <rect x="702.35" y="29.30" width="9.18" height="7.38" fill="url(#shade-xmas)"/>
+    <rect x="720.15" y="29.30" width="13.63" height="7.38" fill="url(#shade-xmas)"/>
+    <rect x="733.50" y="29.30" width="13.63" height="7.38" fill="url(#grad-xmas)"/>
+    <rect x="746.85" y="29.30" width="4.73" height="7.38" fill="url(#shade-xmas)"/>
+    <rect x="764.65" y="29.30" width="9.18" height="7.38" fill="url(#shade-xmas)"/>
+    <rect x="773.55" y="29.30" width="13.63" height="7.38" fill="url(#grad-xmas)"/>
+    <rect x="786.90" y="29.30" width="9.18" height="7.38" fill="url(#shade-xmas)"/>
+    <rect x="795.80" y="29.30" width="13.63" height="7.38" fill="url(#grad-xmas)"/>
+    <rect x="809.15" y="29.30" width="9.18" height="7.38" fill="url(#shade-xmas)"/>
+    <rect x="818.05" y="29.30" width="13.63" height="7.38" fill="url(#grad-xmas)"/>
+    <rect x="840.30" y="29.30" width="22.53" height="7.38" fill="url(#shade-xmas)"/>
+    <rect x="862.55" y="29.30" width="13.63" height="7.38" fill="url(#grad-xmas)"/>
+    <rect x="884.80" y="29.30" width="13.63" height="7.38" fill="url(#grad-xmas)"/>
+    <rect x="898.15" y="29.30" width="9.18" height="7.38" fill="url(#shade-xmas)"/>
+    <rect x="248.45" y="36.40" width="4.73" height="7.38" fill="url(#shade-merry)"/>
+    <rect x="252.90" y="36.40" width="13.63" height="7.38" fill="url(#grad-merry)"/>
+    <rect x="270.70" y="36.40" width="13.63" height="7.38" fill="url(#shade-merry)"/>
+    <rect x="292.95" y="36.40" width="4.73" height="7.38" fill="url(#shade-merry)"/>
+    <rect x="297.40" y="36.40" width="13.63" height="7.38" fill="url(#grad-merry)"/>
+    <rect x="315.20" y="36.40" width="4.73" height="7.38" fill="url(#shade-merry)"/>
+    <rect x="319.65" y="36.40" width="31.43" height="7.38" fill="url(#grad-merry)"/>
+    <rect x="359.70" y="36.40" width="4.73" height="7.38" fill="url(#shade-merry)"/>
+    <rect x="364.15" y="36.40" width="13.63" height="7.38" fill="url(#grad-merry)"/>
+    <rect x="381.95" y="36.40" width="13.63" height="7.38" fill="url(#shade-merry)"/>
+    <rect x="404.20" y="36.40" width="4.73" height="7.38" fill="url(#shade-merry)"/>
+    <rect x="408.65" y="36.40" width="13.63" height="7.38" fill="url(#grad-merry)"/>
+    <rect x="426.45" y="36.40" width="13.63" height="7.38" fill="url(#shade-merry)"/>
+    <rect x="448.70" y="36.40" width="4.73" height="7.38" fill="url(#shade-merry)"/>
+    <rect x="453.15" y="36.40" width="13.63" height="7.38" fill="url(#grad-merry)"/>
+    <rect x="470.95" y="36.40" width="4.73" height="7.38" fill="url(#shade-merry)"/>
+    <rect x="475.40" y="36.40" width="13.63" height="7.38" fill="url(#grad-merry)"/>
+    <rect x="506.55" y="36.40" width="4.73" height="7.38" fill="url(#shade-xmas)"/>
+    <rect x="511.00" y="36.40" width="13.63" height="7.38" fill="url(#grad-xmas)"/>
+    <rect x="568.85" y="36.40" width="4.73" height="7.38" fill="url(#shade-xmas)"/>
+    <rect x="573.30" y="36.40" width="13.63" height="7.38" fill="url(#grad-xmas)"/>
+    <rect x="591.10" y="36.40" width="4.73" height="7.38" fill="url(#shade-xmas)"/>
+    <rect x="595.55" y="36.40" width="13.63" height="7.38" fill="url(#grad-xmas)"/>
+    <rect x="617.80" y="36.40" width="4.73" height="7.38" fill="url(#shade-xmas)"/>
+    <rect x="622.25" y="36.40" width="13.63" height="7.38" fill="url(#grad-xmas)"/>
+    <rect x="640.05" y="36.40" width="13.63" height="7.38" fill="url(#shade-xmas)"/>
+    <rect x="662.30" y="36.40" width="4.73" height="7.38" fill="url(#shade-xmas)"/>
+    <rect x="666.75" y="36.40" width="13.63" height="7.38" fill="url(#grad-xmas)"/>
+    <rect x="684.55" y="36.40" width="9.18" height="7.38" fill="url(#shade-xmas)"/>
+    <rect x="693.45" y="36.40" width="22.53" height="7.38" fill="url(#grad-xmas)"/>
+    <rect x="729.05" y="36.40" width="4.73" height="7.38" fill="url(#shade-xmas)"/>
+    <rect x="733.50" y="36.40" width="13.63" height="7.38" fill="url(#grad-xmas)"/>
+    <rect x="769.10" y="36.40" width="4.73" height="7.38" fill="url(#shade-xmas)"/>
+    <rect x="773.55" y="36.40" width="13.63" height="7.38" fill="url(#grad-xmas)"/>
+    <rect x="791.35" y="36.40" width="4.73" height="7.38" fill="url(#shade-xmas)"/>
+    <rect x="795.80" y="36.40" width="13.63" height="7.38" fill="url(#grad-xmas)"/>
+    <rect x="813.60" y="36.40" width="4.73" height="7.38" fill="url(#shade-xmas)"/>
+    <rect x="818.05" y="36.40" width="13.63" height="7.38" fill="url(#grad-xmas)"/>
+    <rect x="844.75" y="36.40" width="31.43" height="7.38" fill="url(#grad-xmas)"/>
+    <rect x="880.35" y="36.40" width="9.18" height="7.38" fill="url(#shade-xmas)"/>
+    <rect x="889.25" y="36.40" width="22.53" height="7.38" fill="url(#grad-xmas)"/>
+    <rect x="248.45" y="43.50" width="4.73" height="7.38" fill="url(#shade-merry)"/>
+    <rect x="252.90" y="43.50" width="13.63" height="7.38" fill="url(#grad-merry)"/>
+    <rect x="292.95" y="43.50" width="4.73" height="7.38" fill="url(#shade-merry)"/>
+    <rect x="297.40" y="43.50" width="13.63" height="7.38" fill="url(#grad-merry)"/>
+    <rect x="315.20" y="43.50" width="4.73" height="7.38" fill="url(#shade-merry)"/>
+    <rect x="319.65" y="43.50" width="13.63" height="7.38" fill="url(#grad-merry)"/>
+    <rect x="333.00" y="43.50" width="13.63" height="7.38" fill="url(#shade-merry)"/>
+    <rect x="359.70" y="43.50" width="4.73" height="7.38" fill="url(#shade-merry)"/>
+    <rect x="364.15" y="43.50" width="13.63" height="7.38" fill="url(#grad-merry)"/>
+    <rect x="404.20" y="43.50" width="4.73" height="7.38" fill="url(#shade-merry)"/>
+    <rect x="408.65" y="43.50" width="13.63" height="7.38" fill="url(#grad-merry)"/>
+    <rect x="448.70" y="43.50" width="4.73" height="7.38" fill="url(#shade-merry)"/>
+    <rect x="453.15" y="43.50" width="13.63" height="7.38" fill="url(#grad-merry)"/>
+    <rect x="470.95" y="43.50" width="4.73" height="7.38" fill="url(#shade-merry)"/>
+    <rect x="475.40" y="43.50" width="13.63" height="7.38" fill="url(#grad-merry)"/>
+    <rect x="506.55" y="43.50" width="9.18" height="7.38" fill="url(#shade-xmas)"/>
+    <rect x="515.45" y="43.50" width="13.63" height="7.38" fill="url(#grad-xmas)"/>
+    <rect x="551.05" y="43.50" width="13.63" height="7.38" fill="url(#grad-xmas)"/>
+    <rect x="568.85" y="43.50" width="4.73" height="7.38" fill="url(#shade-xmas)"/>
+    <rect x="573.30" y="43.50" width="13.63" height="7.38" fill="url(#grad-xmas)"/>
+    <rect x="591.10" y="43.50" width="4.73" height="7.38" fill="url(#shade-xmas)"/>
+    <rect x="595.55" y="43.50" width="13.63" height="7.38" fill="url(#grad-xmas)"/>
+    <rect x="617.80" y="43.50" width="4.73" height="7.38" fill="url(#shade-xmas)"/>
+    <rect x="622.25" y="43.50" width="13.63" height="7.38" fill="url(#grad-xmas)"/>
+    <rect x="662.30" y="43.50" width="4.73" height="7.38" fill="url(#shade-xmas)"/>
+    <rect x="666.75" y="43.50" width="13.63" height="7.38" fill="url(#grad-xmas)"/>
+    <rect x="689.00" y="43.50" width="18.08" height="7.38" fill="url(#shade-xmas)"/>
+    <rect x="706.80" y="43.50" width="13.63" height="7.38" fill="url(#grad-xmas)"/>
+    <rect x="729.05" y="43.50" width="4.73" height="7.38" fill="url(#shade-xmas)"/>
+    <rect x="733.50" y="43.50" width="13.63" height="7.38" fill="url(#grad-xmas)"/>
+    <rect x="751.30" y="43.50" width="13.63" height="7.38" fill="url(#grad-xmas)"/>
+    <rect x="769.10" y="43.50" width="4.73" height="7.38" fill="url(#shade-xmas)"/>
+    <rect x="773.55" y="43.50" width="13.63" height="7.38" fill="url(#grad-xmas)"/>
+    <rect x="791.35" y="43.50" width="4.73" height="7.38" fill="url(#shade-xmas)"/>
+    <rect x="795.80" y="43.50" width="13.63" height="7.38" fill="url(#grad-xmas)"/>
+    <rect x="813.60" y="43.50" width="4.73" height="7.38" fill="url(#shade-xmas)"/>
+    <rect x="818.05" y="43.50" width="13.63" height="7.38" fill="url(#grad-xmas)"/>
+    <rect x="840.30" y="43.50" width="13.63" height="7.38" fill="url(#grad-xmas)"/>
+    <rect x="853.65" y="43.50" width="9.18" height="7.38" fill="url(#shade-xmas)"/>
+    <rect x="862.55" y="43.50" width="13.63" height="7.38" fill="url(#grad-xmas)"/>
+    <rect x="884.80" y="43.50" width="18.08" height="7.38" fill="url(#shade-xmas)"/>
+    <rect x="902.60" y="43.50" width="13.63" height="7.38" fill="url(#grad-xmas)"/>
+    <rect x="248.45" y="50.60" width="22.53" height="7.38" fill="url(#grad-merry)"/>
+    <rect x="292.95" y="50.60" width="22.53" height="7.38" fill="url(#grad-merry)"/>
+    <rect x="315.20" y="50.60" width="9.18" height="7.38" fill="url(#shade-merry)"/>
+    <rect x="324.10" y="50.60" width="26.98" height="7.38" fill="url(#grad-merry)"/>
+    <rect x="359.70" y="50.60" width="22.53" height="7.38" fill="url(#grad-merry)"/>
+    <rect x="404.20" y="50.60" width="22.53" height="7.38" fill="url(#grad-merry)"/>
+    <rect x="448.70" y="50.60" width="9.18" height="7.38" fill="url(#shade-merry)"/>
+    <rect x="457.60" y="50.60" width="31.43" height="7.38" fill="url(#grad-merry)"/>
+    <rect x="511.00" y="50.60" width="9.18" height="7.38" fill="url(#shade-xmas)"/>
+    <rect x="519.90" y="50.60" width="40.33" height="7.38" fill="url(#grad-xmas)"/>
+    <rect x="568.85" y="50.60" width="18.08" height="7.38" fill="url(#grad-xmas)"/>
+    <rect x="591.10" y="50.60" width="22.53" height="7.38" fill="url(#grad-xmas)"/>
+    <rect x="617.80" y="50.60" width="22.53" height="7.38" fill="url(#grad-xmas)"/>
+    <rect x="662.30" y="50.60" width="22.53" height="7.38" fill="url(#grad-xmas)"/>
+    <rect x="689.00" y="50.60" width="26.98" height="7.38" fill="url(#grad-xmas)"/>
+    <rect x="729.05" y="50.60" width="9.18" height="7.38" fill="url(#shade-xmas)"/>
+    <rect x="737.95" y="50.60" width="22.53" height="7.38" fill="url(#grad-xmas)"/>
+    <rect x="769.10" y="50.60" width="22.53" height="7.38" fill="url(#grad-xmas)"/>
+    <rect x="791.35" y="50.60" width="4.73" height="7.38" fill="url(#shade-xmas)"/>
+    <rect x="795.80" y="50.60" width="13.63" height="7.38" fill="url(#grad-xmas)"/>
+    <rect x="813.60" y="50.60" width="22.53" height="7.38" fill="url(#grad-xmas)"/>
+    <rect x="835.85" y="50.60" width="9.18" height="7.38" fill="url(#shade-xmas)"/>
+    <rect x="844.75" y="50.60" width="35.88" height="7.38" fill="url(#grad-xmas)"/>
+    <rect x="884.80" y="50.60" width="26.98" height="7.38" fill="url(#grad-xmas)"/>
+    <rect x="244.00" y="57.70" width="22.53" height="7.38" fill="url(#shade-merry)"/>
+    <rect x="288.50" y="57.70" width="22.53" height="7.38" fill="url(#shade-merry)"/>
+    <rect x="319.65" y="57.70" width="26.98" height="7.38" fill="url(#shade-merry)"/>
+    <rect x="355.25" y="57.70" width="22.53" height="7.38" fill="url(#shade-merry)"/>
+    <rect x="399.75" y="57.70" width="22.53" height="7.38" fill="url(#shade-merry)"/>
+    <rect x="453.15" y="57.70" width="22.53" height="7.38" fill="url(#shade-merry)"/>
+    <rect x="475.40" y="57.70" width="13.63" height="7.38" fill="url(#grad-merry)"/>
+    <rect x="515.45" y="57.70" width="40.33" height="7.38" fill="url(#shade-xmas)"/>
+    <rect x="564.40" y="57.70" width="18.08" height="7.38" fill="url(#shade-xmas)"/>
+    <rect x="586.65" y="57.70" width="22.53" height="7.38" fill="url(#shade-xmas)"/>
+    <rect x="613.35" y="57.70" width="22.53" height="7.38" fill="url(#shade-xmas)"/>
+    <rect x="657.85" y="57.70" width="22.53" height="7.38" fill="url(#shade-xmas)"/>
+    <rect x="684.55" y="57.70" width="26.98" height="7.38" fill="url(#shade-xmas)"/>
+    <rect x="733.50" y="57.70" width="22.53" height="7.38" fill="url(#shade-xmas)"/>
+    <rect x="764.65" y="57.70" width="22.53" height="7.38" fill="url(#shade-xmas)"/>
+    <rect x="791.35" y="57.70" width="13.63" height="7.38" fill="url(#shade-xmas)"/>
+    <rect x="809.15" y="57.70" width="22.53" height="7.38" fill="url(#shade-xmas)"/>
+    <rect x="840.30" y="57.70" width="35.88" height="7.38" fill="url(#shade-xmas)"/>
+    <rect x="880.35" y="57.70" width="26.98" height="7.38" fill="url(#shade-xmas)"/>
+    <rect x="453.15" y="64.80" width="13.63" height="7.38" fill="url(#grad-merry)"/>
+    <rect x="470.95" y="64.80" width="4.73" height="7.38" fill="url(#shade-merry)"/>
+    <rect x="475.40" y="64.80" width="13.63" height="7.38" fill="url(#grad-merry)"/>
+    <rect x="448.70" y="71.90" width="9.18" height="7.38" fill="url(#shade-merry)"/>
+    <rect x="457.60" y="71.90" width="26.98" height="7.38" fill="url(#grad-merry)"/>
+    <rect x="453.15" y="79.00" width="26.98" height="7.38" fill="url(#shade-merry)"/>
+  </g>
+
+  <!-- Winter village ASCII panorama -->
+  <g font-family="JetBrains Mono, Consolas, Courier New, monospace" font-size="10.6" font-weight="600">
+    <text x="40.8" y="148.0" xml:space="preserve"><tspan fill="url(#c-xmas)">              </tspan><tspan fill="url(#c-star)">_..---.                                         </tspan><tspan fill="url(#c-xmas)">.                                            </tspan><tspan fill="url(#c-tree)">_...._                     </tspan><tspan fill="url(#c-star)">*                                  </tspan></text>
+    <text x="40.8" y="161.5" xml:space="preserve"><tspan fill="url(#c-xmas)">   </tspan><tspan fill="url(#c-star)">*        .'   .-'                         </tspan><tspan fill="url(#c-xmas)">+                                  </tspan><tspan fill="url(#c-star)">\  _  /                    </tspan><tspan fill="url(#c-tree)">.::</tspan><tspan fill="url(#c-orn)">o</tspan><tspan fill="url(#c-tree)">:::::.      </tspan><tspan fill="url(#c-xmas)">.                               </tspan><tspan fill="url(#c-star)">*             </tspan></text>
+    <text x="40.8" y="175.0" xml:space="preserve"><tspan fill="url(#c-xmas)">           </tspan><tspan fill="url(#c-star)">/   .'         </tspan><tspan fill="url(#c-xmas)">.                                                      </tspan><tspan fill="url(#c-star)">(\o/)       *            </tspan><tspan fill="url(#c-tree)">.:::'''':</tspan><tspan fill="url(#c-orn)">o</tspan><tspan fill="url(#c-tree)">:.                                                   </tspan></text>
+    <text x="40.8" y="188.5" xml:space="preserve"><tspan fill="url(#c-xmas)">          </tspan><tspan fill="url(#c-star)">|   |                                        *                     ---  / \  ---                </tspan><tspan fill="url(#c-tree)">:</tspan><tspan fill="url(#c-orn)">o</tspan><tspan fill="url(#c-tree)">:_    _:::                          </tspan><tspan fill="url(#c-xmas)">+                        </tspan></text>
+    <text x="40.8" y="202.0" xml:space="preserve"><tspan fill="url(#c-xmas)">          </tspan><tspan fill="url(#c-star)">|   |                   *                                               &gt;*&lt;                     </tspan><tspan fill="url(#c-tree)">`:}_</tspan><tspan fill="url(#c-orn)">&gt;()&lt;</tspan><tspan fill="url(#c-tree)">_{:'                                             </tspan><tspan fill="url(#c-xmas)">+     </tspan></text>
+    <text x="40.8" y="215.5" xml:space="preserve"><tspan fill="url(#c-xmas)">     +     </tspan><tspan fill="url(#c-star)">\   '.                                                                </tspan><tspan fill="url(#c-tree)">&gt;</tspan><tspan fill="url(#c-orn)">0</tspan><tspan fill="url(#c-tree)">&lt;</tspan><tspan fill="url(#c-orn)">@</tspan><tspan fill="url(#c-tree)">&lt;                 @    `'//\\'`    @    </tspan><tspan fill="url(#c-xmas)">+                                           </tspan></text>
+    <text x="40.8" y="229.0" xml:space="preserve"><tspan fill="url(#c-xmas)">            </tspan><tspan fill="url(#c-star)">'._  '-._       *                                                   </tspan><tspan fill="url(#c-tree)">&gt;&gt;&gt;</tspan><tspan fill="url(#c-orn)">@</tspan><tspan fill="url(#c-tree)">&lt;&lt;</tspan><tspan fill="url(#c-orn)">*              @ #     </tspan><tspan fill="url(#c-hearth)">//  \\     </tspan><tspan fill="url(#c-orn)"># @     </tspan><tspan fill="url(#c-xmas)">.                                   .    </tspan></text>
+    <text x="40.8" y="242.5" xml:space="preserve"><tspan fill="url(#c-xmas)">  +            </tspan><tspan fill="url(#c-star)">`''--'                           </tspan><tspan fill="url(#c-xmas)">.                              </tspan><tspan fill="url(#c-tree)">&gt;</tspan><tspan fill="url(#c-orn)">@</tspan><tspan fill="url(#c-tree)">&gt;</tspan><tspan fill="url(#c-orn)">*</tspan><tspan fill="url(#c-tree)">&lt;</tspan><tspan fill="url(#c-orn)">0</tspan><tspan fill="url(#c-tree)">&lt;&lt;&lt;           </tspan><tspan fill="url(#c-hearth)">__</tspan><tspan fill="url(#c-orn)">#</tspan><tspan fill="url(#c-hearth)">_</tspan><tspan fill="url(#c-orn)">#</tspan><tspan fill="url(#c-hearth)">____/'____'\____</tspan><tspan fill="url(#c-orn)">#</tspan><tspan fill="url(#c-hearth)">_</tspan><tspan fill="url(#c-orn)">#</tspan><tspan fill="url(#c-hearth)">__                        </tspan><tspan fill="url(#c-xmas)">+                   </tspan></text>
+    <text x="40.8" y="256.0" xml:space="preserve"><tspan fill="url(#c-xmas)">                                                          </tspan><tspan fill="url(#c-star)">*                   </tspan><tspan fill="url(#c-tree)">&gt;</tspan><tspan fill="url(#c-orn)">*</tspan><tspan fill="url(#c-tree)">&gt;&gt;</tspan><tspan fill="url(#c-orn)">@</tspan><tspan fill="url(#c-tree)">&lt;&lt;&lt;</tspan><tspan fill="url(#c-orn)">@</tspan><tspan fill="url(#c-tree)">&lt;&lt;         </tspan><tspan fill="url(#c-hearth)">[__________________________]            </tspan><tspan fill="url(#c-star)">*                              </tspan></text>
+    <text x="40.8" y="269.5" xml:space="preserve"><tspan fill="url(#c-xmas)">              .                        +                                     </tspan><tspan fill="url(#c-tree)">&gt;</tspan><tspan fill="url(#c-orn)">@</tspan><tspan fill="url(#c-tree)">&gt;&gt;</tspan><tspan fill="url(#c-orn)">0</tspan><tspan fill="url(#c-tree)">&lt;&lt;&lt;</tspan><tspan fill="url(#c-orn)">*</tspan><tspan fill="url(#c-tree)">&lt;&lt;</tspan><tspan fill="url(#c-orn)">@</tspan><tspan fill="url(#c-tree)">&lt;         </tspan><tspan fill="url(#c-hearth)">|=_- </tspan><tspan fill="url(#c-orn)">.</tspan><tspan fill="url(#c-tree)">-</tspan><tspan fill="url(#c-orn)">/</tspan><tspan fill="url(#c-tree)">\ /</tspan><tspan fill="url(#c-orn)">\ /</tspan><tspan fill="url(#c-tree)">\ /</tspan><tspan fill="url(#c-orn)">\</tspan><tspan fill="url(#c-tree)">-</tspan><tspan fill="url(#c-orn)">-</tspan><tspan fill="url(#c-tree)">. </tspan><tspan fill="url(#c-hearth)">=_-|                                 </tspan><tspan fill="url(#c-star)">*          </tspan></text>
+    <text x="40.8" y="283.0" xml:space="preserve"><tspan fill="url(#c-xmas)">                               +                                            </tspan><tspan fill="url(#c-tree)">&gt;</tspan><tspan fill="url(#c-orn)">*</tspan><tspan fill="url(#c-tree)">&gt;&gt;</tspan><tspan fill="url(#c-orn)">0</tspan><tspan fill="url(#c-tree)">&lt;&lt;</tspan><tspan fill="url(#c-orn)">@</tspan><tspan fill="url(#c-tree)">&lt;&lt;&lt;</tspan><tspan fill="url(#c-orn)">@</tspan><tspan fill="url(#c-tree)">&lt;&lt;&lt;        </tspan><tspan fill="url(#c-hearth)">|-_= </tspan><tspan fill="url(#c-orn)">| \ \</tspan><tspan fill="url(#c-tree)">\ \</tspan><tspan fill="url(#c-orn)">\ \</tspan><tspan fill="url(#c-tree)">\ \ |</tspan><tspan fill="url(#c-orn)">-</tspan><tspan fill="url(#c-hearth)">_=-|                      </tspan><tspan fill="url(#c-xmas)">.                     </tspan></text>
+    <text x="40.8" y="296.5" xml:space="preserve"><tspan fill="url(#c-xmas)">     </tspan><tspan fill="url(#c-star)">*                                         +   </tspan><tspan fill="url(#c-xmas)">.                       </tspan><tspan fill="url(#c-tree)">&gt;</tspan><tspan fill="url(#c-orn)">@</tspan><tspan fill="url(#c-tree)">&gt;&gt;</tspan><tspan fill="url(#c-orn)">*</tspan><tspan fill="url(#c-tree)">&lt;&lt;</tspan><tspan fill="url(#c-orn)">@</tspan><tspan fill="url(#c-tree)">&lt;&gt;</tspan><tspan fill="url(#c-orn)">*</tspan><tspan fill="url(#c-tree)">&lt;&lt;</tspan><tspan fill="url(#c-orn)">0</tspan><tspan fill="url(#c-tree)">&lt;</tspan><tspan fill="url(#c-orn)">*</tspan><tspan fill="url(#c-tree)">&lt;       </tspan><tspan fill="url(#c-hearth)">|_=-=</tspan><tspan fill="url(#c-orn)">| / /</tspan><tspan fill="url(#c-tree)">/ /</tspan><tspan fill="url(#c-orn)">/ /</tspan><tspan fill="url(#c-tree)">/ / |</tspan><tspan fill="url(#c-orn)">_</tspan><tspan fill="url(#c-hearth)">=-_|                                        </tspan><tspan fill="url(#c-xmas)">+   </tspan></text>
+    <text x="40.8" y="310.0" xml:space="preserve"><tspan fill="url(#c-xmas)">                    .                          </tspan><tspan fill="url(#c-star)">A             \*/          </tspan><tspan fill="url(#c-tree)">&gt;</tspan><tspan fill="url(#c-orn)">0</tspan><tspan fill="url(#c-tree)">&gt;&gt;</tspan><tspan fill="url(#c-orn)">*</tspan><tspan fill="url(#c-tree)">&lt;&lt;</tspan><tspan fill="url(#c-orn)">@</tspan><tspan fill="url(#c-tree)">&lt;&gt;</tspan><tspan fill="url(#c-orn)">0</tspan><tspan fill="url(#c-tree)">&gt;&lt;&lt;</tspan><tspan fill="url(#c-orn)">*</tspan><tspan fill="url(#c-tree)">&lt;</tspan><tspan fill="url(#c-orn)">@</tspan><tspan fill="url(#c-tree)">&lt;&lt;      </tspan><tspan fill="url(#c-hearth)">|=_- </tspan><tspan fill="url(#c-orn)">|</tspan><tspan fill="url(#c-tree)">`</tspan><tspan fill="url(#c-orn)">-</tspan><tspan fill="url(#c-tree)">'</tspan><tspan fill="url(#c-orn)">`</tspan><tspan fill="url(#c-tree)">-</tspan><tspan fill="url(#c-orn)">'</tspan><tspan fill="url(#c-tree)">`</tspan><tspan fill="url(#c-orn)">-</tspan><tspan fill="url(#c-tree)">'</tspan><tspan fill="url(#c-orn)">`</tspan><tspan fill="url(#c-tree)">-</tspan><tspan fill="url(#c-orn)">'  </tspan><tspan fill="url(#c-tree)">|</tspan><tspan fill="url(#c-orn)">=</tspan><tspan fill="url(#c-hearth)">_=-|          </tspan><tspan fill="url(#c-xmas)">_</tspan><tspan fill="url(#c-merry)">Π</tspan><tspan fill="url(#c-xmas)">_   </tspan><tspan fill="url(#c-star)">.               *           </tspan></text>
+    <text x="40.8" y="323.5" xml:space="preserve"><tspan fill="url(#c-xmas)">                                            __/_\__      </tspan><tspan fill="url(#c-gift)">___\\U//___     </tspan><tspan fill="url(#c-tree)">&gt;</tspan><tspan fill="url(#c-orn)">*</tspan><tspan fill="url(#c-tree)">&gt;&gt;</tspan><tspan fill="url(#c-orn)">@</tspan><tspan fill="url(#c-tree)">&gt;&lt;</tspan><tspan fill="url(#c-orn)">0</tspan><tspan fill="url(#c-tree)">&lt;&lt;</tspan><tspan fill="url(#c-orn)">*</tspan><tspan fill="url(#c-tree)">&gt;&gt;</tspan><tspan fill="url(#c-orn)">@</tspan><tspan fill="url(#c-tree)">&gt;&lt;</tspan><tspan fill="url(#c-orn)">*</tspan><tspan fill="url(#c-tree)">&lt;</tspan><tspan fill="url(#c-orn)">0</tspan><tspan fill="url(#c-tree)">&lt;&lt;     </tspan><tspan fill="url(#c-hearth)">| =_-| </tspan><tspan fill="url(#c-fire)">o          o </tspan><tspan fill="url(#c-hearth)">|_==_|         </tspan><tspan fill="url(#c-xmas)">/___\   </tspan><tspan fill="url(#c-star)">*                          </tspan></text>
+    <text x="40.8" y="337.0" xml:space="preserve"><tspan fill="url(#c-xmas)">  .           </tspan><tspan fill="url(#c-hearth)">_Π_____</tspan><tspan fill="url(#c-xmas)">.</tspan><tspan fill="url(#c-merry)">♥                    </tspan><tspan fill="url(#c-xmas)">/\</tspan><tspan fill="url(#c-fire)">-'o'-</tspan><tspan fill="url(#c-xmas)">/\     </tspan><tspan fill="url(#c-gift)">|\\ | | \\|    </tspan><tspan fill="url(#c-tree)">&gt;</tspan><tspan fill="url(#c-orn)">@</tspan><tspan fill="url(#c-tree)">&gt;&gt;</tspan><tspan fill="url(#c-orn)">0</tspan><tspan fill="url(#c-tree)">&lt;</tspan><tspan fill="url(#c-orn)">*</tspan><tspan fill="url(#c-tree)">&lt;&lt;</tspan><tspan fill="url(#c-orn)">0</tspan><tspan fill="url(#c-tree)">&gt;&gt;</tspan><tspan fill="url(#c-orn)">@</tspan><tspan fill="url(#c-tree)">&lt;&lt;</tspan><tspan fill="url(#c-orn)">0</tspan><tspan fill="url(#c-tree)">&lt;&lt;&lt;</tspan><tspan fill="url(#c-orn)">*</tspan><tspan fill="url(#c-tree)">&lt;</tspan><tspan fill="url(#c-orn)">@</tspan><tspan fill="url(#c-tree)">&lt;    </tspan><tspan fill="url(#c-hearth)">|=_- | </tspan><tspan fill="url(#c-fire)">!     (    ! </tspan><tspan fill="url(#c-hearth)">|</tspan><tspan fill="url(#c-fire)">=</tspan><tspan fill="url(#c-hearth)">-_=|        </tspan><tspan fill="url(#c-xmas)">/ </tspan><tspan fill="url(#c-star)">(o) </tspan><tspan fill="url(#c-xmas)">\           +          .      </tspan></text>
+    <text x="40.8" y="350.5" xml:space="preserve"><tspan fill="url(#c-xmas)">             /~~</tspan><tspan fill="url(#c-orn)">o</tspan><tspan fill="url(#c-xmas)">~</tspan><tspan fill="url(#c-orn)">*</tspan><tspan fill="url(#c-xmas)">~~~\      </tspan><tspan fill="url(#c-star)">*            _</tspan><tspan fill="url(#c-hearth)">||:</tspan><tspan fill="url(#c-star)">&lt;_&gt;</tspan><tspan fill="url(#c-hearth)">:||</tspan><tspan fill="url(#c-star)">_    </tspan><tspan fill="url(#c-gift)">| \\| | _(UU)_ </tspan><tspan fill="url(#c-tree)">&gt;((</tspan><tspan fill="url(#c-orn)">*</tspan><tspan fill="url(#c-tree)">))_&gt;</tspan><tspan fill="url(#c-orn)">0</tspan><tspan fill="url(#c-tree)">&gt;&lt;</tspan><tspan fill="url(#c-orn)">*</tspan><tspan fill="url(#c-tree)">&lt;</tspan><tspan fill="url(#c-orn)">0</tspan><tspan fill="url(#c-tree)">&gt;&lt;</tspan><tspan fill="url(#c-orn)">@</tspan><tspan fill="url(#c-tree)">&lt;&lt;&lt;</tspan><tspan fill="url(#c-orn)">0</tspan><tspan fill="url(#c-tree)">&lt;</tspan><tspan fill="url(#c-orn)">*</tspan><tspan fill="url(#c-tree)">&lt;  </tspan><tspan fill="url(#c-hearth)">_|-,-=| </tspan><tspan fill="url(#c-fire)">!    ).    ! </tspan><tspan fill="url(#c-hearth)">|-_-=|_      </tspan><tspan fill="url(#c-xmas)">/_______\                            </tspan></text>
+    <text x="40.8" y="364.0" xml:space="preserve"><tspan fill="url(#c-xmas)">            /</tspan><tspan fill="url(#c-tree)">===========</tspan><tspan fill="url(#c-xmas)">\                /\_/</tspan><tspan fill="url(#c-tree)">=====</tspan><tspan fill="url(#c-xmas)">\_/\   </tspan><tspan fill="url(#c-gift)">|\ \| || / //||.</tspan><tspan fill="url(#c-orn)">*</tspan><tspan fill="url(#c-gift)">.</tspan><tspan fill="url(#c-orn)">*</tspan><tspan fill="url(#c-gift)">.</tspan><tspan fill="url(#c-orn)">*</tspan><tspan fill="url(#c-gift)">.</tspan><tspan fill="url(#c-tree)">|&gt;&gt;</tspan><tspan fill="url(#c-orn)">@</tspan><tspan fill="url(#c-tree)">&lt;&lt;</tspan><tspan fill="url(#c-orn)">*</tspan><tspan fill="url(#c-tree)">&lt;&lt;</tspan><tspan fill="url(#c-orn)">@</tspan><tspan fill="url(#c-tree)">&gt;&gt;&lt;</tspan><tspan fill="url(#c-orn)">0</tspan><tspan fill="url(#c-tree)">&lt;&lt;</tspan><tspan fill="url(#c-orn)">@</tspan><tspan fill="url(#c-tree)">&lt;</tspan><tspan fill="url(#c-xmas)">/=-((=_</tspan><tspan fill="url(#c-hearth)">| </tspan><tspan fill="url(#c-fire)">! </tspan><tspan fill="url(#c-hearth)">__</tspan><tspan fill="url(#c-fire)">(:')</tspan><tspan fill="url(#c-hearth)">__ </tspan><tspan fill="url(#c-fire)">! </tspan><tspan fill="url(#c-hearth)">|</tspan><tspan fill="url(#c-fire)">=</tspan><tspan fill="url(#c-hearth)">_==_-\     </tspan><tspan fill="url(#c-gift)">|</tspan><tspan fill="url(#c-tree)">=======</tspan><tspan fill="url(#c-gift)">|                       </tspan><tspan fill="url(#c-star)">*    </tspan></text>
+    <text x="40.8" y="377.5" xml:space="preserve"><tspan fill="url(#c-xmas)">  _</tspan><tspan fill="url(#c-merry)">██</tspan><tspan fill="url(#c-xmas)">_      </tspan><tspan fill="url(#c-hearth)">| [</tspan><tspan fill="url(#c-fire)">#</tspan><tspan fill="url(#c-hearth)">]   [</tspan><tspan fill="url(#c-fire)">#</tspan><tspan fill="url(#c-hearth)">] |    </tspan><tspan fill="url(#c-tree)">*/.*.\*     </tspan><tspan fill="url(#c-hearth)">|[</tspan><tspan fill="url(#c-fire)">#</tspan><tspan fill="url(#c-hearth)">] | | [</tspan><tspan fill="url(#c-fire)">#</tspan><tspan fill="url(#c-hearth)">]|   </tspan><tspan fill="url(#c-gift)">|\\_|_|&amp;&amp;_// ||</tspan><tspan fill="url(#c-orn)">*</tspan><tspan fill="url(#c-gift)">.</tspan><tspan fill="url(#c-orn)">*</tspan><tspan fill="url(#c-gift)">.</tspan><tspan fill="url(#c-orn)">*</tspan><tspan fill="url(#c-gift)">.</tspan><tspan fill="url(#c-orn)">*</tspan><tspan fill="url(#c-tree)">|_</tspan><tspan fill="url(#c-hearth)">\\db//__     </tspan><tspan fill="url(#c-xmas)">(</tspan><tspan fill="url(#c-hearth)">\_</tspan><tspan fill="url(#c-xmas)">/)-=))-</tspan><tspan fill="url(#c-hearth)">|/</tspan><tspan fill="url(#c-fire)">^</tspan><tspan fill="url(#c-hearth)">\</tspan><tspan fill="url(#c-fire)">=^=^^=^=</tspan><tspan fill="url(#c-hearth)">/</tspan><tspan fill="url(#c-fire)">^</tspan><tspan fill="url(#c-hearth)">\| _=-_-_\    </tspan><tspan fill="url(#c-gift)">|[</tspan><tspan fill="url(#c-fire)">#</tspan><tspan fill="url(#c-gift)">] [</tspan><tspan fill="url(#c-fire)">#</tspan><tspan fill="url(#c-gift)">]|       </tspan><tspan fill="url(#c-hearth)">_Π___.</tspan><tspan fill="url(#c-merry)">♥        </tspan><tspan fill="url(#c-tree)">/.\   </tspan></text>
+    <text x="40.8" y="391.0" xml:space="preserve"><tspan fill="url(#c-xmas)"> ( </tspan><tspan fill="url(#c-orn)">'</tspan><tspan fill="url(#c-fire)">v</tspan><tspan fill="url(#c-orn)">'</tspan><tspan fill="url(#c-xmas)">)    _|___._</tspan><tspan fill="url(#c-orn)">*</tspan><tspan fill="url(#c-xmas)">_____|_   </tspan><tspan fill="url(#c-tree)">*/</tspan><tspan fill="url(#c-star)">♫</tspan><tspan fill="url(#c-tree)">.</tspan><tspan fill="url(#c-star)">♫</tspan><tspan fill="url(#c-tree)">\*     </tspan><tspan fill="url(#c-hearth)">|</tspan><tspan fill="url(#c-tree)">===========</tspan><tspan fill="url(#c-hearth)">|   </tspan><tspan fill="url(#c-gift)">&quot;&quot;&quot;&quot;|'.'.'.|~~|.</tspan><tspan fill="url(#c-orn)">*</tspan><tspan fill="url(#c-gift)">.</tspan><tspan fill="url(#c-orn)">*</tspan><tspan fill="url(#c-gift)">.</tspan><tspan fill="url(#c-orn)">*</tspan><tspan fill="url(#c-tree)">|     </tspan><tspan fill="url(#c-hearth)">____</tspan><tspan fill="url(#c-xmas)">|</tspan><tspan fill="url(#c-hearth)">_   </tspan><tspan fill="url(#c-xmas)">=('.')=//   </tspan><tspan fill="url(#c-hearth)">,------------.            </tspan><tspan fill="url(#c-xmas)">_|_______|_     /~</tspan><tspan fill="url(#c-orn)">*o*</tspan><tspan fill="url(#c-xmas)">~~\ </tspan><tspan fill="url(#c-gift)">._.   </tspan><tspan fill="url(#c-tree)">/</tspan><tspan fill="url(#c-orn)">o</tspan><tspan fill="url(#c-tree)">.</tspan><tspan fill="url(#c-orn)">*</tspan><tspan fill="url(#c-tree)">\  </tspan></text>
+    <text x="40.8" y="404.5" xml:space="preserve"><tspan fill="url(#c-xmas)">( . </tspan><tspan fill="url(#c-orn)">: </tspan><tspan fill="url(#c-xmas)">.)    </tspan><tspan fill="url(#c-hearth)">| [</tspan><tspan fill="url(#c-fire)">#</tspan><tspan fill="url(#c-hearth)">] [|] [</tspan><tspan fill="url(#c-fire)">#</tspan><tspan fill="url(#c-hearth)">] | </tspan><tspan fill="url(#c-tree)">/</tspan><tspan fill="url(#c-orn)">o </tspan><tspan fill="url(#c-xmas)">'</tspan><tspan fill="url(#c-star)">♫ </tspan><tspan fill="url(#c-xmas)">' </tspan><tspan fill="url(#c-orn)">o</tspan><tspan fill="url(#c-tree)">\   </tspan><tspan fill="url(#c-hearth)">| [</tspan><tspan fill="url(#c-fire)">#</tspan><tspan fill="url(#c-hearth)">] _ [</tspan><tspan fill="url(#c-fire)">#</tspan><tspan fill="url(#c-hearth)">] |   </tspan><tspan fill="url(#c-gift)">jgs |'.'.'.|   </tspan><tspan fill="url(#c-tree)">^^^^^^|__</tspan><tspan fill="url(#c-hearth)">__</tspan><tspan fill="url(#c-xmas)">|&gt;&gt;&gt;&gt;&gt;&gt;|  ( ~~~ )/   (</tspan><tspan fill="url(#c-hearth)">((((((())))))))           </tspan><tspan fill="url(#c-gift)">| [</tspan><tspan fill="url(#c-fire)">#</tspan><tspan fill="url(#c-gift)">] [</tspan><tspan fill="url(#c-star)">||</tspan><tspan fill="url(#c-gift)">]|     </tspan><tspan fill="url(#c-tree)">|[</tspan><tspan fill="url(#c-fire)">#</tspan><tspan fill="url(#c-tree)">] [</tspan><tspan fill="url(#c-star)">I</tspan><tspan fill="url(#c-tree)">]| </tspan><tspan fill="url(#c-gift)">|</tspan><tspan fill="url(#c-merry)">+</tspan><tspan fill="url(#c-gift)">| </tspan><tspan fill="url(#c-tree)">/..</tspan><tspan fill="url(#c-orn)">*</tspan><tspan fill="url(#c-tree)">..\ </tspan></text>
+    <text x="40.8" y="418.0" xml:space="preserve"><tspan fill="url(#c-xmas)">(..</tspan><tspan fill="url(#c-orn)">'</tspan><tspan fill="url(#c-xmas)">_</tspan><tspan fill="url(#c-orn)">'</tspan><tspan fill="url(#c-xmas)">..)   </tspan><tspan fill="url(#c-star)">|</tspan><tspan fill="url(#c-hearth)">_____</tspan><tspan fill="url(#c-star)">|</tspan><tspan fill="url(#c-hearth)">_</tspan><tspan fill="url(#c-star)">|</tspan><tspan fill="url(#c-hearth)">_____</tspan><tspan fill="url(#c-star)">|  </tspan><tspan fill="url(#c-hearth)">╬╬╬╬╬╬╬   __|:_:_</tspan><tspan fill="url(#c-star)">[I]</tspan><tspan fill="url(#c-hearth)">_:_:|__     </tspan><tspan fill="url(#c-gift)">~~~~~~~~         </tspan><tspan fill="url(#c-tree)">'&quot;&quot;</tspan><tspan fill="url(#c-xmas)">&quot;&quot;`------'  `w---w`     </tspan><tspan fill="url(#c-hearth)">`------------'            </tspan><tspan fill="url(#c-gift)">|____|____|     </tspan><tspan fill="url(#c-tree)">|___|___</tspan><tspan fill="url(#c-hearth)">╬ </tspan><tspan fill="url(#c-gift)">|_|   </tspan><tspan fill="url(#c-hearth)">|_|   </tspan></text>
+  </g>
+</svg>
