@@ -2,7 +2,6 @@ name: Generate Snake
 
 on:
   schedule:
-    # Run every 12 hours
     - cron: "0 */12 * * *"
   workflow_dispatch:
   push:
@@ -27,16 +26,17 @@ jobs:
           github_user_name: ${{ github.repository_owner }}
           github_token: ${{ secrets.SNAKE_TOKEN || github.token }}
           outputs: |
-            dist/ocean.gif?color_background=#eae4e4&color_snake=black&color_dots=#d6c9c9,#d69c9c,#d60606,#800303,#4d0202
-            dist/github-snake-dark.svg?color_background=#eae4e4&color_snake=black&color_dots=#d6c9c9,#d69c9c,#d60606,#800303,#4d0202
+            dist/santa-snake.svg?color_background=#eae4e4&color_snake=black&color_dots=#d6c9c9,#d69c9c,#d60606,#800303,#4d0202
 
-      - name: Verify Snake Has Contributions
+      - name: Customize Santa Snake and Sort Progress Bar
         id: check
         run: |
-          if grep -q "@keyframes c0" dist/github-snake-dark.svg; then
+          if grep -q "@keyframes c0" dist/santa-snake.svg; then
+            mkdir -p dist-santa
+            node .github/scripts/santa-hat.mjs dist/santa-snake.svg dist-santa/santa-snake.svg
             echo "animated=true" >> "$GITHUB_OUTPUT"
           else
-            echo "::warning::No contributions visible (check profile privacy or SNAKE_TOKEN); skipping push to preserve animated output."
+            echo "::warning::No contributions visible; skipping push to preserve animated output."
             echo "animated=false" >> "$GITHUB_OUTPUT"
           fi
 
@@ -45,6 +45,6 @@ jobs:
         uses: crazy-max/ghaction-github-pages@v3.1.0
         with:
           target_branch: output
-          build_dir: dist
+          build_dir: dist-santa
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}

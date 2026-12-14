@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 38" width="100%" height="38" role="img" aria-label="Subtle crimson-white-blue Morse code holiday divider">
+  <defs>
+    <filter id="morse-glow" x="-10%" y="-80%" width="120%" height="260%">
+      <feGaussianBlur in="SourceGraphic" stdDeviation="1.05" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <linearGradient id="rule-left" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#30363d" stop-opacity="0"/>
+      <stop offset="100%" stop-color="#ff6b6b" stop-opacity="0.45"/>
+    </linearGradient>
+    <linearGradient id="rule-right" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#79c0ff" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#30363d" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Subtle coral-white-ice Morse code divider -->
+  <line x1="10" y1="19" x2="40" y2="19" stroke="url(#rule-left)" stroke-width="1"/>
+  <line x1="840" y1="19" x2="870" y2="19" stroke="url(#rule-right)" stroke-width="1"/>
+  <text x="440" y="22.5" text-anchor="middle"
+        font-family="JetBrains Mono, Consolas, Courier New, monospace"
+        font-size="10.6" font-weight="700" letter-spacing="0.45"
+        filter="url(#morse-glow)" xml:space="preserve"><tspan fill="#6e7681">-</tspan><tspan fill="#747680">-</tspan> <tspan fill="#80757e">.</tspan> <tspan fill="#8c747c">.</tspan><tspan fill="#92737c">-</tspan><tspan fill="#98737b">.</tspan> <tspan fill="#a47279">.</tspan><tspan fill="#aa7178">-</tspan><tspan fill="#b07177">.</tspan> <tspan fill="#bd7075">-</tspan><tspan fill="#c37074">.</tspan><tspan fill="#c96f73">-</tspan><tspan fill="#cf6f72">-</tspan>   <tspan fill="#e76d6f">-</tspan><tspan fill="#ed6c6e">.</tspan><tspan fill="#f36c6d">-</tspan><tspan fill="#f96b6c">.</tspan> <tspan fill="#fe6f6f">.</tspan><tspan fill="#fe7273">.</tspan><tspan fill="#fd7676">.</tspan><tspan fill="#fc797a">.</tspan> <tspan fill="#fb8182">.</tspan><tspan fill="#fa8485">-</tspan><tspan fill="#f98889">.</tspan> <tspan fill="#f88f91">.</tspan><tspan fill="#f79395">.</tspan> <tspan fill="#f69a9c">.</tspan><tspan fill="#f59ea0">.</tspan><tspan fill="#f5a1a4">.</tspan> <tspan fill="#f3a8ab">-</tspan> <tspan fill="#f2b0b3">-</tspan><tspan fill="#f1b3b7">-</tspan> <tspan fill="#f0babe">.</tspan><tspan fill="#efbec2">-</tspan> <tspan fill="#eec5c9">.</tspan><tspan fill="#edc9cd">.</tspan><tspan fill="#eccdd1">.</tspan>   <tspan fill="#e9dbe0">.</tspan><tspan fill="#e9dfe4">-</tspan> <tspan fill="#e7e6eb">-</tspan><tspan fill="#e7e9ef">.</tspan> <tspan fill="#e3ecf3">-</tspan><tspan fill="#e0ebf4">.</tspan><tspan fill="#dde9f4">.</tspan>   <tspan fill="#d1e4f5">.</tspan><tspan fill="#cee3f6">-</tspan>   <tspan fill="#c2def7">.</tspan><tspan fill="#bfddf7">.</tspan><tspan fill="#bcdcf8">.</tspan><tspan fill="#b9daf8">.</tspan> <tspan fill="#b3d8f9">.</tspan><tspan fill="#b0d7f9">-</tspan> <tspan fill="#a9d4fa">.</tspan><tspan fill="#a6d3fa">-</tspan><tspan fill="#a3d2fa">-</tspan><tspan fill="#a0d0fb">.</tspan> <tspan fill="#9acefb">.</tspan><tspan fill="#97cdfc">-</tspan><tspan fill="#94cbfc">-</tspan><tspan fill="#91cafc">.</tspan> <tspan fill="#8bc8fd">-</tspan><tspan fill="#88c6fd">.</tspan><tspan fill="#85c5fe">-</tspan><tspan fill="#82c4fe">-</tspan>   <tspan fill="#79bdfa">-</tspan><tspan fill="#78baf5">.</tspan> <tspan fill="#77b4ea">.</tspan> <tspan fill="#76aee0">.</tspan><tspan fill="#76aada">-</tspan><tspan fill="#75a7d5">-</tspan>   <tspan fill="#749bc0">-</tspan><tspan fill="#7398bb">.</tspan><tspan fill="#7395b6">-</tspan><tspan fill="#7292b0">-</tspan> <tspan fill="#718ca6">.</tspan> <tspan fill="#70859b">.</tspan><tspan fill="#708296">-</tspan> <tspan fill="#6f7c8c">.</tspan><tspan fill="#6e7986">-</tspan><tspan fill="#6e7681">.</tspan></text>
+</svg>
