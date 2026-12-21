@@ -5,13 +5,14 @@
 ### Skills
 
 <p>
-  <img height="38" src="https://skillicons.dev/icons?i=c,cpp,python,ts,go,bash,react,nextjs,nestjs,tailwind,postgres,prisma,redis,docker&perline=14&theme=dark" alt="C, C++, Python, TypeScript, Go, Bash, React, Next.js, NestJS, Tailwind CSS, PostgreSQL, Prisma, Redis, Docker" />
+  <img height="38" src="https://skillicons.dev/icons?i=c,cpp,python,ts,go,bash,react,nextjs,nestjs,tailwind,postgres,redis,docker,sqlite,linux&perline=16&theme=dark" alt="C, C++, Python, TypeScript, Go, Bash, React, Next.js, NestJS, Tailwind CSS, PostgreSQL, Redis, Docker, SQLite, Linux" />
 </p>
 <p>
   <sub>
-    <b>Systems:</b> C · C++ · Python · Go · Bash<br>
+    <b>Systems:</b> C · C++ · Python · Go · Bash (compilers, low-level tooling)<br>
+    <b>Backend &amp; APIs:</b> FastAPI · PostgreSQL · Redis · SQLite · Alembic · REST · Spotify / Last.fm APIs<br>
     <b>Web &amp; ERP:</b> TypeScript · Next.js · React · NestJS · Tailwind · Frappe · ERPNext<br>
-    <b>Data &amp; Infra:</b> PostgreSQL · Drizzle · Prisma · Redis · Docker · Turborepo
+    <b>DevOps &amp; Testing:</b> Docker · Caddy · k6 · GitHub Actions
   </sub>
 </p>
 
@@ -26,7 +27,7 @@
 <table align="center" width="100%">
 <tr>
 <td width="50%" align="center">
-  <img src="https://github-readme-stats.shion.dev/api?username=mi-vault&show_icons=true&hide_border=true&hide_rank=true&border_radius=5&title_color=d60606&icon_color=a371f7&text_color=d6c9c9&bg_color=0d1117" alt="GitHub Stats" />
+  <img src="https://github-readme-stats.vercel.app/api?username=mi-vault&show_icons=true&hide_border=true&border_radius=5&title_color=d60606&icon_color=a371f7&text_color=d6c9c9&bg_color=0d1117" alt="GitHub Stats" />
 </td>
 <td width="50%" align="center">
   <img src="https://streak-stats.demolab.com?user=mi-vault&theme=dark&stroke=21262d&ring=d60606&fire=d60606&currStreakNum=d6c9c9&currStreakLabel=d60606&sideNums=d6c9c9&sideLabels=a371f7&dates=8b949e&background=0d1117&hide_border=true&border_radius=5" alt="GitHub Streak" />
@@ -42,6 +43,8 @@
 ### About me
 
 * 🎄 currently wrapped up [`mibicc`](https://github.com/mi-vault/mibicc): a self-hosting C99 compiler targeting Linux and Windows x64 ABIs
+* 🧪 building [`testbench`](https://github.com/mi-vault/testbench): central feedback, error-telemetry, test-run and analytics hub (FastAPI + PostgreSQL + Redis) — `mibicc`'s suite already reports into it
+* 🎧 personal side project: sorting 3,000+ Spotify Liked Songs by title/date/genre and building playlists in one click
 * 🏗️ engineering custom **ERPNext & Frappe** systems and **Next.js, NestJS & PostgreSQL** platforms
 * ❄️ interests: systems programming, compilers, database internals
 
