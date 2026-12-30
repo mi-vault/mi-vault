@@ -27,7 +27,7 @@
 <table align="center" width="100%">
 <tr>
 <td width="50%" align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=mi-vault&show_icons=true&hide_border=true&border_radius=5&title_color=d60606&icon_color=a371f7&text_color=d6c9c9&bg_color=0d1117" alt="GitHub Stats" />
+  <img src="https://github-readme-stats-eight-theta.vercel.app/api?username=mi-vault&show_icons=true&hide_border=true&border_radius=5&title_color=d60606&icon_color=a371f7&text_color=d6c9c9&bg_color=0d1117" alt="GitHub Stats" />
 </td>
 <td width="50%" align="center">
   <img src="https://streak-stats.demolab.com?user=mi-vault&theme=dark&stroke=21262d&ring=d60606&fire=d60606&currStreakNum=d6c9c9&currStreakLabel=d60606&sideNums=d6c9c9&sideLabels=a371f7&dates=8b949e&background=0d1117&hide_border=true&border_radius=5" alt="GitHub Streak" />
